@@ -38,6 +38,7 @@ def output_directory() -> Path:
     return Path("/output")
 
 
+# Output contract: entry.txt holds exactly 138 characters, no trailing newline; sha256 80accc3b7bc510e184bab4e0d2961790598a29693249b7d7a35e8d778658cba5.
 # Determinism is the point here: the same fixed line lands in the file, run after run.
 def main() -> None:
     """Write ENTRY to entry.txt in the output directory, with no newline."""
